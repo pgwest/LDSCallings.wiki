@@ -6,3 +6,4 @@ Future Work: Describe a roadmap for future development, with additional features
 6. ckeditor 
 7. lets encrypt to renew certificate. https.
 8. send notes and notifications to other admins
+9. edit personal information
