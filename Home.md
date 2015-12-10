@@ -1,3 +1,5 @@
+![](https://github.com/pgwest/LDSCallings/blob/master/ldsCallings%20Screeshots/Screen%20Shot%202015-12-10%20at%204.31.24%20PM.png)
+
 Welcome to the LDSCallings wiki!
 
 Description: The purpose of this site is to provide a tool for managing callings in LDS wards. 
