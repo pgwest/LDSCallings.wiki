@@ -4,7 +4,7 @@
 
 ## Users 
 The User schema looks like 
-`{  
+{  
    name,  
    username,  
    pasword_hash,  
@@ -14,11 +14,11 @@ The User schema looks like
    email:  
    resetPasswordToken:  
    resetPasswordExpires:  
-}  `
+}  
 
 Or in the code as:  
 
-`var userSchema = new Schema({  
+var userSchema = new Schema({  
   name: String,  
   username: {type: String, index: true, unique: true},  
   password_hash: String,  
@@ -28,7 +28,7 @@ Or in the code as:
   email: {type: String, required:true, unique: true},  
   resetPasswordToken : String,  
   resetPasswordExpires: Date,  
-});  `
+});  
 
 ## Tables 
 The Table schema looks like   
