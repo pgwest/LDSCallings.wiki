@@ -1,4 +1,4 @@
-# Future Work: A roadmap for future development:
+# Roadmap for future development:
 
 ## 1. Connect current to actions 
 * Organizations and Callings in Current will match Organizations and Callings in Actions. 
