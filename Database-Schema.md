@@ -4,17 +4,17 @@
 
 ## Users 
 The User schema looks like 
-{  
-   name,  
-   username,  
-   pasword_hash,  
-   ward:  
-   wardId:  
-   calling:  
-   email:  
-   resetPasswordToken:  
-   resetPasswordExpires:  
-}  
+`{  `
+   `name,  `
+   `username,  `
+   `pasword_hash,  `
+   `ward:  `
+   `wardId:  `
+   `calling:  `
+   `email:  `
+   `resetPasswordToken:  `
+   `resetPasswordExpires:  `
+`}  `
 
 Or in the code as:  
 
@@ -42,13 +42,13 @@ The Table schema looks like
 
 or in code as 
 
-`var tableSchema = new Schema({  `
-  `user: {type: ObjectId, ref: 'users'},  `
-  `id: Number,  `
-  `key: Number,  `
-  `title: String,  `
-  `tableData: [],  `
-`});  `
+var tableSchema = new Schema({  
+  user: {type: ObjectId, ref: 'users'},  
+  id: Number,  
+  key: Number,  
+  title: String,  
+  tableData: [],  
+});  
   
 # Groups
 Yet to come, not currently implemented
